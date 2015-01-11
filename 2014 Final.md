@@ -24,4 +24,8 @@ https://140.130.17.17:8443/?id=986
 
 2. 同學的協助
 
+＊補充：由於 OpenShift 的齒輪數已滿,所以將week12的功課放置至
+
+https://github.com/baconLEE/week---12/blob/master/week12%E8%A3%9C.py
+
          
